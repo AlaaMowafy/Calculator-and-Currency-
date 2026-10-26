@@ -1,0 +1,18 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.calc-screen {
+    min-height: 85px;
+    word-break: break-all;
+    word-wrap: break-word;
+}
+
+button.btn {
+    transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+button.btn:active {
+    transform: scale(0.96);
+    filter: brightness(90%);
+}
